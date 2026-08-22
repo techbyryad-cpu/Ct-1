@@ -1,5 +1,111 @@
 #EXTM3U
 
+############################################################
+##########################  BEIN  ##########################
+############################################################
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BEIN Sports News
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/2296
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sport NBA HD
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/49691
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 1 HD (FR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/3682
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 2 HD (FR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/47302
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 3 HD (FR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/3680
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 1 FullHD (FR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/73
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 2 FullHD (FR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/74
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 3 FullHD (FR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/52172
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 1 English HD
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54470
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 2 English HD
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54469
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 3 English HD
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54471
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports XTRA 1
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/10
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports XTRA 2
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/53670
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 1 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/1
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 2 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/2
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 3 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/3
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 4 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/4
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 5 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/5
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 6 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/6
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 7 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/7
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 8 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/9
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 9 HD (AR)
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 1 PH
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/55597
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 3 PH
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/55598
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 1 ID
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54010
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 2 ID
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54011
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 1 USA
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/3587
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 2 USA
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54350
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 3 USA
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54352
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 4 USA
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54353
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 5 USA
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54354
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 6 USA
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54355
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 7 USA
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54356
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg" group-title="BeIN",BeIN Sports 8 USA
+http://server.sibfungold.info:8080/gazi2po2/@sq1zpg7B9Rpo2@/54357
+
 ############################
 ###      SPORTS         ###
 ############################
